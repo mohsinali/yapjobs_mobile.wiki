@@ -1,24 +1,25 @@
 ## Smoke Testing  
-sign in with ID   
-apply for any job    
-remove any job  from list    
-Apply filter for any job    
-Add new skill    
-Add new Language    
-Update Profile    
-Check different status of jobs    
-Add exp  
-upload video  
-apply sort    
-chat    
-radius from bugger menu    
-Interested roles    
-Push for new job    
-push for shortlist    
-push for Profile viewed    
-Push for chat    
-chat notification    
-Push for invite    
-Sign up with new user  
+1) Sign in with ID   
+2) Apply for any job    
+3) Remove any job  from list    
+4) Apply filter for any job    
+5) Add new skill    
+6) Add new Language    
+7) Update Profile    
+8) Check different status of jobs    
+9) Add experience   
+10) Upload video  
+11) Apply sort    
+12) chat with one employer  
+13) chat with multiple employer    
+14) Radius from bugger menu    
+15) Interested roles    
+16)Push for new job    
+17) Push for shortlist    
+18) Push for Profile viewed    
+19) Push for chat    
+20) Chat notification    
+21) Push for invite    
+22) Sign up with new user  
   
   
