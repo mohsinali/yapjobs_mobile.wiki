@@ -21,5 +21,16 @@
 20) Chat notification    
 21) Push for invite    
 22) Sign up with new user  
-  
+ possible ids could be :+1: 
+Smoke Testing 
+
+Possible id 
+tester.tester@example.com.pk
+tester!@example.com
+tester$@example.com
+tester+123#@gmail.com
+tester-_tester@example.com (characters could be #!$%&'*+-/=?^_`{}|~ )
+tester.tester@example.com.pk
+tester123456+@gmail.com
+ 
   
